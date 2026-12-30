@@ -59,10 +59,10 @@ export const env = Object.freeze({
     isProduction: nodeEnv === 'production',
     isTest: nodeEnv === 'test',
     port: positiveInteger(process.env.PORT, 5000, 'PORT'),
-    webUrl: process.env.WEB_URL || 'http://localhost:5173',
+    webUrl: process.env.WEB_URL,
     mongodbUri:
-        process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/krikbuzz_live',
-    redisUrl: process.env.REDIS_URL || 'redis://127.0.0.1:6379',
+        process.env.MONGODB_URI,
+    redisUrl: process.env.REDIS_URL,
     jwtSecret,
     jwtExpiresIn: process.env.JWT_EXPIRES_IN || '7d',
     bcryptRounds: integerInRange(

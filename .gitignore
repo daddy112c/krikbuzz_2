@@ -11,9 +11,8 @@ apps/*/.env.*
 !apps/*/.env.example
 
 # Builds
-dist/
-build/
-apps/frontend/dist/
+.env
+.env.example
 coverage/
 
 # Logs
